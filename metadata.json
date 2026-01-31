@@ -1,0 +1,9 @@
+{
+  "name": "Copy of SAIF - Sistema Angolano de Inteligência Forense",
+  "description": "Plataforma avançada de investigação criminal digital e perícia forense, em conformidade com as leis de proteção de dados e cibercrime de Angola.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
